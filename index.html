@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TallerU — Talleres y Orientación Práctica</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand">TallerU</a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proposito">Propósito</a></li>
+          <li class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-trigger"
+              aria-expanded="false"
+              aria-controls="menu-guias"
+            >
+              Guías <span aria-hidden="true">▾</span>
+            </button>
+            <ul id="menu-guias" class="dropdown-menu" hidden>
+              <li><a href="#pasos">Pasos (01–03)</a></li>
+              <li><a href="#explorar">Filtrar talleres</a></li>
+              <li><a href="#historias">Experiencias</a></li>
+            </ul>
+          </li>
+          <li><a href="#inscripcion">Inscribirme</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- 2. HERO (2 columnas, banda suave) -->
+    <section class="band band--soft">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">APRENDIZAJE PRÁCTICO EN EL CAMPUS</p>
+          <h1>Aprende haciendo. Avanza con claridad.</h1>
+          <p class="lead">
+            En TallerU reunimos talleres cortos de diseño, desarrollo y usabilidad con cupos visibles para que elijas según tu horario y modalidad sin vueltas.
+          </p>
+          <div class="hero-actions">
+            <a href="#explorar" class="btn btn-primary">Explorar talleres</a>
+            <a href="#inscripcion" class="link-inline">Reservar cupo</a>
+          </div>
+          <p class="micro-note">Cupos actualizados al instante durante tu sesión.</p>
+        </div>
+
+        <figure class="hero-card">
+          <div class="svg-frame">
+            <svg viewBox="0 0 400 240" role="img" aria-label="Estudiantes trabajando en equipo con laptops y esquemas">
+              <rect width="400" height="240" rx="14" fill="#ede6f7" />
+              <rect x="44" y="42" width="165" height="115" rx="10" fill="#ffffff" stroke="#4c2a85" stroke-width="3" />
+              <rect x="62" y="62" width="90" height="12" rx="6" fill="#7c5fa8" />
+              <rect x="62" y="84" width="128" height="10" rx="5" fill="#d6c9eb" />
+              <rect x="62" y="102" width="104" height="10" rx="5" fill="#d6c9eb" />
+              <circle cx="285" cy="86" r="34" fill="#7c5fa8" />
+              <path d="M235 178 C235 142, 335 142, 335 178 Z" fill="#4c2a85" />
+              <rect x="115" y="176" width="170" height="14" rx="7" fill="#4c2a85" />
+            </svg>
+          </div>
+          <figcaption>Sesiones prácticas pensadas para estudiantes en movimiento.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. BLOQUE NARRATIVO (2 columnas, banda de color) -->
+    <section id="proposito" class="band band--accent">
+      <div class="container two-col">
+        <div class="visual-panel">
+          <svg viewBox="0 0 400 250" role="img" aria-label="Diagrama visual de organización de talleres y horarios">
+            <rect width="400" height="250" rx="16" fill="#644791" />
+            <rect x="38" y="38" width="324" height="174" rx="12" fill="#ffffff" />
+            <rect x="62" y="64" width="130" height="52" rx="8" fill="#f2eef9" stroke="#4c2a85" stroke-width="2" />
+            <rect x="208" y="64" width="130" height="52" rx="8" fill="#4c2a85" />
+            <rect x="62" y="134" width="276" height="48" rx="8" fill="#ede6f7" />
+            <circle cx="88" cy="158" r="10" fill="#4c2a85" />
+            <rect x="110" y="152" width="180" height="12" rx="6" fill="#7c5fa8" />
+          </svg>
+        </div>
+
+        <div class="narrative-copy">
+          <p class="eyebrow eyebrow--light">CONOCE LA INICIATIVA</p>
+          <h2>Una ruta simple para elegir sin perder tiempo.</h2>
+          <p>
+            Muchos estudiantes pierden oportunidades de práctica por no saber qué talleres tienen cupo, si son presenciales o virtuales o cómo inscribirse rápido.
+          </p>
+          <h3>Nuestro propósito</h3>
+          <p>
+            Centralizar la información esencial en una vista clara, accesible y directa para tomar decisiones informadas en segundos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PILARES / PASOS (banda suave) -->
+    <section id="pasos" class="band band--soft">
+      <div class="container">
+        <p class="eyebrow">¿CÓMO FUNCIONA?</p>
+        <h2>Tres pasos para asegurar tu espacio.</h2>
+
+        <div class="cards-3">
+          <article class="step-card">
+            <span class="step-tag">01 / Filtra</span>
+            <h3>Elige modalidad</h3>
+            <p>Revisa qué talleres se adaptan mejor a tu rutina: presenciales en campus o virtuales.</p>
+            <a href="#explorar" class="step-link">Ver opciones</a>
+          </article>
+
+          <article class="step-card step-card--featured">
+            <span class="step-tag">02 / Compara</span>
+            <h3>Revisa cupos</h3>
+            <p>Comprueba el objetivo de cada taller y los cupos disponibles antes de confirmar tu registro.</p>
+            <a href="#explorar" class="step-link">Comparar talleres</a>
+          </article>
+
+          <article class="step-card">
+            <span class="step-tag">03 / Confirma</span>
+            <h3>Envía tu solicitud</h3>
+            <p>Completa el formulario breve y recibe confirmación inmediata de tu cupo reservado.</p>
+            <a href="#inscripcion" class="step-link">Ir al formulario</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MÓDULO INTERACTIVO (banda de color) -->
+    <section id="explorar" class="band band--accent">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">CATÁLOGO INTERACTIVO</p>
+        <h2>Filtra por modalidad y revisa los cupos.</h2>
+        <p class="lead lead--light">
+          Selecciona una modalidad para filtrar las tarjetas y actualizar el resumen del panel.
+        </p>
+
+        <div class="interactive-shell">
+          <div class="filter-bar" role="group" aria-label="Filtrar talleres por modalidad">
+            <button type="button" class="filter-pill is-active" data-filter="todos" aria-pressed="true">
+              Todos
+            </button>
+            <button type="button" class="filter-pill" data-filter="Presencial" aria-pressed="false">
+              Presencial
+            </button>
+            <button type="button" class="filter-pill" data-filter="Virtual" aria-pressed="false">
+              Virtual
+            </button>
+          </div>
+
+          <div class="workshop-grid" id="lista-talleres">
+            <article class="workshop-card" data-modalidad="Presencial" data-taller="Diseño de Interfaces">
+              <span class="badge-mode">Presencial · Aula B-204</span>
+              <h3>Diseño de Interfaces</h3>
+              <p>Jerarquía visual, grillas y wireframes prácticos con retroalimentación directa.</p>
+              <p class="quota-line">Cupos disponibles: <strong class="quota-value">8</strong></p>
+            </article>
+
+            <article class="workshop-card" data-modalidad="Virtual" data-taller="Fundamentos Web">
+              <span class="badge-mode">Virtual · Sala en vivo</span>
+              <h3>Fundamentos Web</h3>
+              <p>Estructura semántica en HTML5, estilos limpios en CSS3 y despliegue en GitHub Pages.</p>
+              <p class="quota-line">Cupos disponibles: <strong class="quota-value">12</strong></p>
+            </article>
+
+            <article class="workshop-card" data-modalidad="Presencial" data-taller="Pruebas de Usabilidad">
+              <span class="badge-mode">Presencial · Lab UX-1</span>
+              <h3>Pruebas de Usabilidad</h3>
+              <p>Guiones de prueba, observación de tareas y detección rápida de fricciones en interfaz.</p>
+              <p class="quota-line">Cupos disponibles: <strong class="quota-value">5</strong></p>
+            </article>
+          </div>
+
+          <div class="detail-box" id="panel-detalle">
+            <p class="eyebrow eyebrow--dark" id="detalle-etiqueta">MODO: TODOS LOS TALLERES</p>
+            <h3 id="detalle-titulo">Mostrando las 3 opciones disponibles</h3>
+            <p id="detalle-texto">
+              Puedes elegir entre talleres presenciales o virtuales y luego seleccionar el taller en el formulario inferior.
+            </p>
+            <a href="#inscripcion" class="btn btn-primary">Ir a inscribirme</a>
+          </div>
+        </div>
+
+        <p class="micro-note micro-note--light">
+          Simulación educativa sin servidor: al confirmar una inscripción se descuenta 1 cupo en pantalla.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. GALERÍA + CITA -->
+    <section id="historias" class="band band--accent">
+      <div class="container">
+        <h2>Detrás de cada taller, práctica real.</h2>
+
+        <div class="gallery-grid">
+          <article class="gallery-item">
+            <div class="svg-frame svg-frame--dark">
+              <svg viewBox="0 0 380 210" role="img" aria-label="Ilustración de prototipado de pantallas en grupo">
+                <rect width="380" height="210" rx="14" fill="#ffffff" />
+                <rect x="34" y="34" width="140" height="142" rx="10" fill="#f2eef9" stroke="#4c2a85" stroke-width="2.5" />
+                <rect x="204" y="34" width="142" height="64" rx="10" fill="#7c5fa8" />
+                <rect x="204" y="112" width="142" height="64" rx="10" fill="#4c2a85" />
+              </svg>
+            </div>
+            <p>Prototipos rápidos validados en sesión</p>
+          </article>
+
+          <article class="gallery-item">
+            <div class="svg-frame svg-frame--dark">
+              <svg viewBox="0 0 380 210" role="img" aria-label="Ilustración de revisión de interfaz y accesibilidad">
+                <rect width="380" height="210" rx="14" fill="#ffffff" />
+                <circle cx="110" cy="105" r="52" fill="#ede6f7" stroke="#4c2a85" stroke-width="3" />
+                <path d="M90 106 L105 121 L134 90" fill="none" stroke="#4c2a85" stroke-width="6" stroke-linecap="round" />
+                <rect x="184" y="66" width="156" height="16" rx="8" fill="#4c2a85" />
+                <rect x="184" y="96" width="125" height="12" rx="6" fill="#7c5fa8" />
+                <rect x="184" y="120" width="140" height="12" rx="6" fill="#d6c9eb" />
+              </svg>
+            </div>
+            <p>Revisión de claridad y accesibilidad</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <blockquote>“Una interfaz clara se nota cuando el usuario resuelve sin detenerse a adivinar.”</blockquote>
+      </div>
+    </section>
+
+    <!-- 7. FORMULARIO GUIADO (2 columnas, banda de color) -->
+    <section id="inscripcion" class="band band--accent">
+      <div class="container form-layout">
+        <div class="form-guide">
+          <p class="eyebrow eyebrow--light">SOLICITUD DE CUPO · INSCRIPCIÓN RÁPIDA</p>
+          <h2>Reserva tu espacio en el taller.</h2>
+          <p>
+            Completa tus datos y elige el taller deseado. Si falta algún campo obligatorio, verás una indicación clara antes de confirmar.
+          </p>
+          <p class="form-disclaimer">
+            Prototipo académico sin backend. Utiliza datos de prueba y no ingreses información sensible.
+          </p>
+        </div>
+
+        <div class="form-card">
+          <div id="feedback-box" class="feedback-msg" role="status" aria-live="polite" hidden></div>
+
+          <form id="form-taller" novalidate>
+            <div class="field">
+              <label for="estudiante-nombre">Nombre completo</label>
+              <input
+                id="estudiante-nombre"
+                name="nombre"
+                type="text"
+                placeholder="Ejemplo: Lucía Mendoza"
+              />
+            </div>
+
+            <div class="field">
+              <label for="estudiante-correo">Correo electrónico</label>
+              <input
+                id="estudiante-correo"
+                name="correo"
+                type="email"
+                placeholder="ejemplo@universidad.edu.pe"
+              />
+            </div>
+
+            <div class="field">
+              <label for="taller-elegido">Taller</label>
+              <select id="taller-elegido" name="taller">
+                <option value="">Selecciona un taller</option>
+                <option value="Diseño de Interfaces">Diseño de Interfaces (Presencial)</option>
+                <option value="Fundamentos Web">Fundamentos Web (Virtual)</option>
+                <option value="Pruebas de Usabilidad">Pruebas de Usabilidad (Presencial)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="comentario-previo">Expectativa o duda breve</label>
+              <textarea
+                id="comentario-previo"
+                name="comentario"
+                rows="3"
+                placeholder="Opcional o breve: ¿qué te gustaría practicar?"
+              ></textarea>
+            </div>
+
+            <div class="field-check">
+              <input id="acepta-horario" name="acepta" type="checkbox" />
+              <label for="acepta-horario">
+                Confirmo disponibilidad en el horario del taller seleccionado.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Confirmar inscripción</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TallerU</strong> · Talleres prácticos estudiantiles
+        <p>Contacto de ejemplo: talleres@talleru.edu.pe</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#explorar">Talleres</a>
+        <a href="#inscripcion">Inscribirme</a>
+      </div>
+    </div>
+  </footer>
+</html>
